@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destek — WordGlimpse</title>
+  <meta name="description" content="WordGlimpse iOS uygulaması teknik destek, hata bildirimi ve sık sorulan sorular sayfası.">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="WordGlimpse Ana Sayfa">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="wg-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2F5BEA"/>
+              <stop offset="100%" stop-color="#7040E0"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="15" fill="url(#wg-grad)"/>
+          <rect x="13" y="15" width="38" height="34" rx="8" fill="#FFFFFF"/>
+          <rect x="19" y="21" width="11" height="3" rx="1.5" fill="#E0A526"/>
+          <rect x="19" y="29" width="24" height="5" rx="2.5" fill="#1E243A"/>
+          <rect x="19" y="38" width="18" height="3.5" rx="1.75" fill="#7B829C"/>
+        </svg>
+        <span>WordGlimpse</span>
+      </a>
+      <nav class="site-nav" aria-label="Ana gezinme">
+        <a href="./index.html">Ana Sayfa</a>
+        <a href="./privacy.html">Gizlilik Politikası</a>
+        <a href="./kvkk.html">KVKK</a>
+        <a href="./support.html" aria-current="page">Destek</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Destek ve Hata Bildirimi</h1>
+        <p class="page-meta">
+          WordGlimpse (iOS 16+, sürüm 0.2.0) ile ilgili sorularınız, hata bildirimleriniz veya kelime önerileriniz için doğrudan e-posta üzerinden ulaşabilirsiniz.
+        </p>
+      </div>
+
+      <div class="notice notice-warning" role="note" aria-label="Gizlilik Uyarısı">
+        <strong>Gizliliğiniz için:</strong> Destek e-postalarınızda şifre, doğrulama kodu, kimlik numarası, sağlık bilgisi veya diğer hassas kişisel verilerinizi paylaşmayın. Sorununuzu açıklamak için gerekli olmayan kişisel bilgileri göndermekten kaçının.
+      </div>
+
+      <section class="support-grid" aria-labelledby="direct-contact-heading">
+        <div>
+          <h2 class="section-title" id="direct-contact-heading">Doğrudan İletişim</h2>
+          <div class="email-box">
+            <div>
+              <div style="font-size: 0.875rem; color: var(--wg-text-secondary); margin-bottom: 4px;">Destek ve İletişim E-postası</div>
+              <div class="email-address">
+                <a href="mailto:socialappdevelop@protonmail.com">socialappdevelop@protonmail.com</a>
+              </div>
+              <div style="font-size: 0.85rem; color: var(--wg-text-secondary); margin-top: 6px;">
+                Gönderilen destek e-postaları yalnızca geliştirici (Emre Arabacı) tarafından okunur; hukuken zorunlu durumlar dışında başka kişilerle paylaşılmaz.
+              </div>
+              <div id="copy-status" class="copy-status" aria-live="polite" style="margin-top: 6px;"></div>
+            </div>
+            <div class="email-actions">
+              <a class="btn btn-primary" href="mailto:socialappdevelop@protonmail.com?subject=%5BWordGlimpse%20Destek%5D">E-posta Gönder</a>
+              <button class="btn btn-secondary" type="button" id="copy-email-btn">Adresi Kopyala</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" aria-labelledby="template-heading">
+          <h2 class="section-title" id="template-heading" style="margin-bottom: 8px;">Hızlı Destek E-postası Hazırla</h2>
+          <p style="margin: 0 0 18px; color: var(--wg-text-secondary); font-size: 0.94rem;">
+            Aşağıdaki alanları doldurduğunuzda bu sayfa herhangi bir sunucuya veri göndermez; yalnızca kendi cihazınızdaki e-posta uygulamanızda
+            <code>socialappdevelop@protonmail.com</code> alıcısıyla hazır bir taslak açar.
+          </p>
+          <form id="mailto-form">
+            <div class="form-group">
+              <label for="topic">Konu</label>
+              <select id="topic" name="topic">
+                <option value="Hata Bildirimi">Hata Bildirimi</option>
+                <option value="Widget Sorunu">Ana Ekran / Kilit Ekranı Widget Sorunu</option>
+                <option value="Kelime veya Çeviri Geri Bildirimi">Kelime, Telaffuz veya Çeviri Geri Bildirimi</option>
+                <option value="Gizlilik / KVKK Başvurusu">Gizlilik / KVKK Başvurusu</option>
+                <option value="Genel Destek ve Öneri">Genel Destek ve Öneri</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="device-model">iPhone Modeli (İsteğe Bağlı)</label>
+              <input id="device-model" name="device-model" type="text" placeholder="Örn. iPhone 15">
+            </div>
+            <div class="form-group">
+              <label for="ios-version">iOS Sürümü (İsteğe Bağlı)</label>
+              <input id="ios-version" name="ios-version" type="text" placeholder="Örn. iOS 18.2">
+            </div>
+            <div class="form-group">
+              <label for="message">Açıklama</label>
+              <textarea id="message" name="message" placeholder="Karşılaştığınız durumu veya önerinizi kısaca yazın..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">E-posta Uygulamasında Aç</button>
+            <p class="form-hint">
+              Destek talebi gönderirken ilettiğiniz bilgilerin nasıl işlendiği hakkında
+              <a href="./privacy.html">Gizlilik Politikası</a> ve <a href="./kvkk.html">KVKK Aydınlatma Metni</a> sayfalarını inceleyebilirsiniz.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section aria-labelledby="faq-heading">
+        <h2 class="section-title" id="faq-heading">Sık Sorulan Sorular</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Ana Ekran veya Kilit Ekranı widget'ı nasıl eklenir?</summary>
+            <p>
+              iPhone Ana Ekranında boş bir alana basılı tutun, sol üstteki <strong>+</strong> (Düzenle → Araç Takımı Ekle) düğmesine dokunun ve
+              <strong>WordGlimpse</strong> aramasını yapıp istediğiniz boyuttaki widget'ı ekleyin. Kilit Ekranı için Kilit Ekranına basılı tutarak
+              <strong>Özelleştir → Kilit Ekranı</strong> bölümünden WordGlimpse widget'ını seçebilirsiniz.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Widget uygulamadaki güncel kelimeyle hemen eşleşmezse ne yapmalıyım?</summary>
+            <p>
+              WordGlimpse uygulamasını bir kez açıp ana ekranda kelimeyi güncellediğinizde iOS widget zaman çizelgesi yenilenir.
+              iOS sisteminin pil tasarrufu nedeniyle yenilemeyi geciktirdiği durumlarda widget'ı kaldırıp yeniden eklemek veya iPhone'u yeniden başlatmak yardımcı olabilir.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>WordGlimpse internet bağlantısı veya hesap gerektiriyor mu?</summary>
+            <p>
+              Hayır. Uygulama tamamen çevrimdışı öncelikli çalışır; hesap oluşturma, giriş yapma veya internet bağlantısı gerekmez.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Öğrenme verilerimi nasıl tamamen silebilirim?</summary>
+            <p>
+              Tüm tercih ve öğrenme verileriniz yalnızca kendi iPhone cihazınızda saklanır. Mevcut sürümde Ayarlar içinde tek dokunuşla sıfırlama düğmesi bulunmadığından,
+              verilerinizi kalıcı olarak silmek için WordGlimpse uygulamasını iPhone cihazınızdan kaldırmanız yeterlidir.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>CEFR seviyemi veya günlük kelime hedefimi sonradan değiştirebilir miyim?</summary>
+            <p>
+              Evet. Uygulama içindeki <strong>Ayarlar</strong> sekmesinden A1–C2 CEFR seviyenizi, ilgi alanlarınızı ve günlük kelime hedefinizi (3, 5, 10, 15, 20, 25) dilediğiniz zaman güncelleyebilirsiniz.
+            </p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>WordGlimpse (0.2.0) — Emre Arabacı</span>
+      <div class="footer-links">
+        <a href="./index.html">Ana Sayfa</a>
+        <a href="./privacy.html">Gizlilik Politikası</a>
+        <a href="./kvkk.html">KVKK</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/support.js" defer></script>
+</body>
+</html>
