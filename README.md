@@ -1,6 +1,6 @@
 # WordGlimpse — Resmî Web Sitesi (`wordglimpse-website`)
 
-Bu depo, **WordGlimpse (`0.2.0`)** iOS uygulamasının GitHub Pages üzerinde ücretsiz barındırılacak statik web sitesi için hazırlanmıştır.
+Bu depo, **WordGlimpse (`1.0`)** iOS uygulamasının GitHub Pages üzerinde ücretsiz barındırılacak statik web sitesi için hazırlanmıştır.
 
 - Ana uygulama deposu (`WordGlimpseV2`) **PRIVATE** olarak ayrı tutulur; bu klasör yalnızca halka açık (Public) web sitesi dosyalarını içerir.
 - Sıfır harici font, sıfır CDN, sıfır üçüncü taraf kütüphane, sıfır analitik/çerez/takip kodu içerir.
